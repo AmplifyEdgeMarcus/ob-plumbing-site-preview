@@ -242,3 +242,5 @@ footer .cols,footer .bot{max-width:1240px;margin:0 auto}
 .hero h1{font-size:44px}.card img{width:90px;flex-basis:90px}.fq summary{padding:16px 48px 16px 18px}.fq h3{font-size:17px}.fa{padding:0 18px 18px}}
 
 .prose{overflow-wrap:anywhere;min-width:0}.cform input,.cform textarea,.cform select{min-width:0;max-width:100%;width:100%}.cform input[type=checkbox]{width:18px}.cform label{min-width:0}
+
+.proj .psub{display:block;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--blue);margin:2px 0 6px}.proj p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.5}
