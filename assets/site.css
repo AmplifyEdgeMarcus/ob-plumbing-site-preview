@@ -240,3 +240,5 @@ footer .cols,footer .bot{max-width:1240px;margin:0 auto}
 .prose h2{font-size:29px}.faq .big{font-size:32px}.faq{padding:56px 0}section.content{padding:48px 0}
 .qf,.cform .row2,.team{grid-template-columns:1fr}.smap{columns:1}.areas .alist{grid-template-columns:1fr 1fr}
 .hero h1{font-size:44px}.card img{width:90px;flex-basis:90px}.fq summary{padding:16px 48px 16px 18px}.fq h3{font-size:17px}.fa{padding:0 18px 18px}}
+
+.prose{overflow-wrap:anywhere;min-width:0}.cform input,.cform textarea,.cform select{min-width:0;max-width:100%;width:100%}.cform input[type=checkbox]{width:18px}.cform label{min-width:0}
