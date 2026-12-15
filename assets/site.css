@@ -248,3 +248,6 @@ footer .cols,footer .bot{max-width:1240px;margin:0 auto}
 .rwidget{max-width:1240px;margin:0 auto;min-height:120px;overflow:hidden}.rwidget review-widget{display:block;width:100%;max-width:100%}
 .faq h2.sub2{font-size:30px;margin:40px 0 18px}
 @media(max-width:600px){.faq h2.sub2{font-size:24px}}
+
+.values{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0 22px}.val{background:#F3F7FB;border-top:5px solid var(--blue);padding:18px 20px}.val:nth-child(3n+2){border-top-color:var(--navy)}.val:nth-child(3n){border-top-color:var(--red)}.val .vn{font-family:Oswald;font-size:14px;letter-spacing:.14em;color:var(--blue)}.prose .val h3{margin:2px 0 6px;font-size:22px}.val p{margin:0;color:var(--muted);font-size:15.5px}.vintro{font-size:18px}.vclose{font-family:Oswald;font-size:22px;line-height:1.35;color:var(--navy);border-left:6px solid var(--blue);padding-left:18px}
+@media(max-width:600px){.values{grid-template-columns:1fr}}
