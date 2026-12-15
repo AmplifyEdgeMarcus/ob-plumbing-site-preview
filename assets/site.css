@@ -323,3 +323,15 @@ dl.crew dd{display:block;margin:0;color:var(--muted);font-size:15px;line-height:
 .fbcall{border-left:5px solid var(--red);background:#FBF1F1;padding:14px 18px;margin:22px 0;font-weight:500}.fbcall a{font-weight:700}
 .prose h3{font-size:21px;margin:22px 0 6px;color:var(--navy)}
 @media(max-width:600px){.glance div{grid-template-columns:1fr;gap:2px}}
+
+/* ---- service area map card ---- */
+.mapcard{margin:0;border:4px solid var(--navy);border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 22px 48px rgba(15,53,87,.28),0 4px 10px rgba(15,53,87,.12)}
+.mapcard .map{display:block;width:100%;height:auto}
+.mapcard figcaption{background:var(--navy);color:#fff;padding:12px 18px;font-size:14.5px;line-height:1.4}.mapcard figcaption b{font-family:Oswald,sans-serif;letter-spacing:.06em;text-transform:uppercase;font-weight:600;color:#9fd4f7}.mapcard figcaption span{color:#cfdeec}
+.map .mpin{cursor:pointer;outline:none}.map .mpin .dot{transition:fill .15s}.map .mpin:hover .dot,.map .mpin:focus-visible .dot{fill:#A3262A}.map .mpin:hover text,.map .mpin:focus-visible text{fill:#A3262A}
+.map .hqring{transform-box:fill-box;transform-origin:center;animation:obPing 2.6s ease-out infinite}
+.map .vanbob{animation:obVanBob 3.4s ease-in-out infinite}
+@keyframes obPing{0%{transform:scale(.8);opacity:.9}70%,100%{transform:scale(2.6);opacity:0}}
+@keyframes obVanBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){.map .hqring,.map .vanbob{animation:none}.map .hqring{opacity:.35}}
+@media(max-width:600px){.mapcard{border-width:3px;border-radius:16px}.mapcard figcaption{font-size:12.5px;padding:10px 12px}.mapcard figcaption span{display:none}}
