@@ -253,3 +253,24 @@ footer .cols,footer .bot{max-width:1240px;margin:0 auto}
 @media(max-width:600px){.values{grid-template-columns:1fr}}
 
 .story p{font-size:17px}.story .sig{font-family:Oswald;font-size:19px;color:var(--navy);margin-top:6px}.crew{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 26px}.mem{background:#F3F7FB;border-left:5px solid var(--blue);padding:14px 16px}.mem b{display:block;font-family:Oswald;font-size:22px;color:var(--navy)}.mem span{color:var(--muted);font-size:14.5px}@media(max-width:700px){.crew{grid-template-columns:1fr 1fr}}
+
+/* ---- animated header logo (drip + shimmer), pure CSS, no layout impact ---- */
+header .logo{position:relative;display:block;isolation:isolate}
+header .logo::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
+ -webkit-mask-image:url(img/logo-hd.png),linear-gradient(to bottom,transparent 59%,#000 61%);mask-image:url(img/logo-hd.png),linear-gradient(to bottom,transparent 59%,#000 61%);
+ -webkit-mask-size:100% 100%,100% 100%;mask-size:100% 100%,100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+ -webkit-mask-composite:source-in;mask-composite:intersect;
+ background:linear-gradient(100deg,rgba(255,255,255,0) 42%,rgba(190,236,255,.55) 48%,rgba(255,255,255,.85) 50%,rgba(190,236,255,.55) 52%,rgba(255,255,255,0) 58%) no-repeat;
+ background-size:300% 100%;background-position:120% 0;animation:obShimmer 7s ease-in-out infinite}
+header .logo::after{content:"";position:absolute;pointer-events:none;z-index:2;left:5.2%;top:95.5%;width:3.2%;aspect-ratio:1;
+ margin-left:-1.6%;border-radius:0 50% 50% 50%;transform-origin:50% 0;
+ background:radial-gradient(circle at 62% 62%,#e9f8ff 0 14%,#5cc8f5 34%,#1b86d6 80%);box-shadow:0 0 1px rgba(10,60,120,.35);
+ opacity:0;animation:obDrip 4.2s cubic-bezier(.5,0,.75,.4) infinite}
+@keyframes obShimmer{0%{background-position:120% 0}45%,100%{background-position:-20% 0}}
+@keyframes obDrip{0%{opacity:0;transform:translateY(-35%) rotate(45deg) scale(.15)}
+ 12%{opacity:1}
+ 45%{opacity:1;transform:translateY(-10%) rotate(45deg) scale(1)}
+ 52%{opacity:1;transform:translateY(0) rotate(45deg) scale(1)}
+ 70%{opacity:0;transform:translateY(230%) rotate(45deg) scale(.8)}
+ 100%{opacity:0;transform:translateY(230%) rotate(45deg) scale(.8)}}
+@media (prefers-reduced-motion:reduce){header .logo::before,header .logo::after{animation:none;display:none}}
