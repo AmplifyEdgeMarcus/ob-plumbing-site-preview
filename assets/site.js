@@ -1,0 +1,3 @@
+document.addEventListener('click',function(e){var o=e.target.closest('[data-open-drawer]');var c=e.target.closest('[data-close-drawer]');var d=document.querySelector('.drawer');if(o&&d){e.preventDefault();d.classList.add('open');document.body.style.overflow='hidden'}if(c&&d){d.classList.remove('open');document.body.style.overflow=''}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){var d=document.querySelector('.drawer.open');if(d){d.classList.remove('open');document.body.style.overflow=''}}});
+document.querySelectorAll('form[data-preview]').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.querySelector('.thanks');if(t){t.hidden=false;t.focus()}})});

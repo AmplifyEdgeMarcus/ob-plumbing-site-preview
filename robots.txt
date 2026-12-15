@@ -1,0 +1,9 @@
+# PREVIEW BUILD: block all crawling. Every page also carries <meta name="robots" content="noindex,nofollow">.
+User-agent: *
+Disallow: /
+
+# ---- PRODUCTION robots.txt (use at launch on https://olivebranchplumbingco.com/) ----
+# User-agent: *
+# Allow: /
+#
+# Sitemap: https://olivebranchplumbingco.com/sitemap.xml
