@@ -252,7 +252,7 @@ footer .cols,footer .bot{max-width:1240px;margin:0 auto}
 .values{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:18px 0 22px}.val{background:#F3F7FB;border-top:5px solid var(--blue);padding:18px 20px}.val:nth-child(3n+2){border-top-color:var(--navy)}.val:nth-child(3n){border-top-color:var(--red)}.val .vn{font-family:Oswald;font-size:14px;letter-spacing:.14em;color:var(--blue)}.prose .val h3{margin:2px 0 6px;font-size:22px}.val p{margin:0;color:var(--muted);font-size:15.5px}.vintro{font-size:18px}.vclose{font-family:Oswald;font-size:22px;line-height:1.35;color:var(--navy);border-left:6px solid var(--blue);padding-left:18px}
 @media(max-width:600px){.values{grid-template-columns:1fr}}
 
-.story p{font-size:17px}.story .sig{font-family:Oswald;font-size:19px;color:var(--navy);margin-top:6px}.crew{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0 26px}.mem{background:#F3F7FB;border-left:5px solid var(--blue);padding:14px 16px}.mem b{display:block;font-family:Oswald;font-size:22px;color:var(--navy)}.mem span{color:var(--muted);font-size:14.5px}@media(max-width:700px){.crew{grid-template-columns:1fr 1fr}}
+.story p{font-size:17px}.story .sig{font-family:Oswald;font-size:19px;color:var(--navy);margin-top:6px}
 
 /* ---- animated header logo (drip + shimmer), pure CSS, no layout impact ---- */
 header .logo{position:relative;display:block;isolation:isolate}
@@ -274,3 +274,9 @@ header .logo::after{content:"";position:absolute;pointer-events:none;z-index:2;l
  70%{opacity:0;transform:translateY(230%) rotate(45deg) scale(.8)}
  100%{opacity:0;transform:translateY(230%) rotate(45deg) scale(.8)}}
 @media (prefers-reduced-motion:reduce){header .logo::before,header .logo::after{animation:none;display:none}}
+
+.prose dl.crew,dl.crew{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:14px 0 28px;padding:0}
+dl.crew .mem{display:flex;flex-direction:column;gap:4px;background:#F3F7FB;border-left:5px solid var(--blue);padding:16px 18px;margin:0}
+dl.crew dt{display:block;margin:0;font-family:Oswald,sans-serif;font-weight:700;font-size:22px;line-height:1.15;color:var(--navy)}
+dl.crew dd{display:block;margin:0;color:var(--muted);font-size:15px;line-height:1.35}
+@media(max-width:700px){.prose dl.crew,dl.crew{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
