@@ -244,3 +244,7 @@ footer .cols,footer .bot{max-width:1240px;margin:0 auto}
 .prose{overflow-wrap:anywhere;min-width:0}.cform input,.cform textarea,.cform select{min-width:0;max-width:100%;width:100%}.cform input[type=checkbox]{width:18px}.cform label{min-width:0}
 
 .proj .psub{display:block;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--blue);margin:2px 0 6px}.proj p{margin:0;font-size:14.5px;color:var(--muted);line-height:1.5}
+
+.rwidget{max-width:1240px;margin:0 auto;min-height:120px;overflow:hidden}.rwidget review-widget{display:block;width:100%;max-width:100%}
+.faq h2.sub2{font-size:30px;margin:40px 0 18px}
+@media(max-width:600px){.faq h2.sub2{font-size:24px}}
