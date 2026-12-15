@@ -280,3 +280,10 @@ dl.crew .mem{display:flex;flex-direction:column;gap:4px;background:#F3F7FB;borde
 dl.crew dt{display:block;margin:0;font-family:Oswald,sans-serif;font-weight:700;font-size:22px;line-height:1.15;color:var(--navy)}
 dl.crew dd{display:block;margin:0;color:var(--muted);font-size:15px;line-height:1.35}
 @media(max-width:700px){.prose dl.crew,dl.crew{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 30px}.jump a{display:inline-block;padding:9px 16px;background:#F3F7FB;border:1px solid #d7e3ef;color:var(--navy);font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em;font-size:15px;text-decoration:none}.jump a:hover,.jump a:focus-visible{background:var(--blue);color:#fff}
+.fsec{scroll-margin-top:130px;margin:0 0 40px}.fsec h2{border-bottom:4px solid var(--blue);padding-bottom:8px;margin-bottom:14px}
+.fsec .fq{background:#F3F7FB;border:1px solid #dde7f1;margin:0 0 10px}.fsec .fq summary{cursor:pointer;list-style:none;padding:16px 48px 16px 18px;position:relative}.fsec .fq summary::-webkit-details-marker{display:none}
+.fsec .fq summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font:700 26px/1 Oswald,sans-serif;color:var(--blue)}.fsec .fq[open] summary::after{content:"\2212"}
+.fsec .fq summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}.fsec .fq h3{display:inline;margin:0;font-size:19px;line-height:1.3;color:var(--navy)}.fsec .fa{padding:0 18px 16px}.fsec .fa p{margin:0}.fmore{margin:12px 0 0;font-weight:600}
+@media(max-width:600px){.fsec{scroll-margin-top:100px}.fsec .fq h3{font-size:17px}.jump a{font-size:13px;padding:8px 12px}}
