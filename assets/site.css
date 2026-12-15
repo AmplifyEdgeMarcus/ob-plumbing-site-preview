@@ -335,3 +335,11 @@ dl.crew dd{display:block;margin:0;color:var(--muted);font-size:15px;line-height:
 @keyframes obVanBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
 @media (prefers-reduced-motion:reduce){.map .hqring,.map .vanbob{animation:none}.map .hqring{opacity:.35}}
 @media(max-width:600px){.mapcard{border-width:3px;border-radius:16px}.mapcard figcaption{font-size:12.5px;padding:10px 12px}.mapcard figcaption span{display:none}}
+
+/* ---- license trust bar (above header, site-wide) ---- */
+.licbar{background:var(--navy);color:#fff;font-family:Oswald,sans-serif;font-size:14px;letter-spacing:.09em;text-transform:uppercase;font-weight:500}
+.licbar .wrap{display:flex;align-items:center;justify-content:center;gap:12px;min-height:38px;padding-top:6px;padding-bottom:6px}
+.licbar .lb-main{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:#fff}
+.licbar .lb-sep{color:#9fd4f7}.licbar .lb-x{color:#cfdeec}
+@media(max-width:700px){.licbar{font-size:12.5px;letter-spacing:.07em}.licbar .wrap{min-height:34px}.licbar .lb-hrs,.licbar .lb-sep.lb-x{display:none}}
+@media(max-width:420px){.licbar .lb-x,.licbar .lb-sep{display:none}}
