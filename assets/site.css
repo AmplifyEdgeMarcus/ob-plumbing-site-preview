@@ -448,3 +448,7 @@ footer .bot .blinks a{display:inline}
  .wx-src{position:static;font-size:10.5px}
 }
 @media(max-width:600px){footer .fareas{display:block}}
+
+.bcard img{height:auto}
+footer .bot .copy i{font-style:normal}
+@media(max-width:600px){footer .bot .copy{display:block}footer .bot .copy i{display:none}}
