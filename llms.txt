@@ -7,7 +7,7 @@
 - Payment accepted: cash, debit card, credit card, ACH
 - Address: 8510 MS-178, Olive Branch, MS 38654
 - Hours: Monday-Friday, 7:00 AM-4:00 PM
-- Online scheduling: https://book.servicetitan.com/a70lcl1mruihjig7p2jj5g0s
+- Online scheduling: https://scheduler.servicetitan.com/book/eyJicmFuZElkIjoiYnJhbmRfZ2toanRjdmUxa285eXhiYjF1c3FpODQ5Iiwic2NoZWR1bGVySWQiOiJzY2hlZF92MXJ3Z180OWFmZjg5ZTMyYjMzYWI1Y2IwMGQzMWIifQ%3D%3D
 - Free diagnostic with any repair ($149 dispatch fee, waived when the repair is done). Free estimates on water heater installs.
 - 30-day warranty on repairs and installs (not on drain clogs or customer-supplied parts).
 - Water heaters: tank-style gas and electric (American and Bradford White).
