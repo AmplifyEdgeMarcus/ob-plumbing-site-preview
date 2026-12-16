@@ -1,2 +1,3 @@
 # Production 301 redirects (apply at launch on olivebranchplumbingco.com)
+# Blog: all 13 posts keep their old /blog/<slug> URLs (the new site adds a trailing slash), so no per-post redirects are needed.
 /water-treatment/ /water-pressure/ 301
