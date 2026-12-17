@@ -2,8 +2,8 @@
 User-agent: *
 Disallow: /
 
-# ---- PRODUCTION robots.txt (use at launch on https://olivebranchplumbingco.com/) ----
+# ---- PRODUCTION robots.txt (use at launch on https://www.olivebranchplumbingco.com/) ----
 # User-agent: *
 # Allow: /
 #
-# Sitemap: https://olivebranchplumbingco.com/sitemap.xml
+# Sitemap: https://www.olivebranchplumbingco.com/sitemap.xml
