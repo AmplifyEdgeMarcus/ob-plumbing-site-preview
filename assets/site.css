@@ -484,3 +484,10 @@ footer .f-areas .fa-g>span{display:block;color:#9DB33A;font:600 12.5px/1 Oswald,
  footer .bot .copy{order:1}footer .bot .blinks{order:2;display:block}footer .bot .pw{order:3}
  footer .bot .blinks a+a:before{content:" \00b7  ";color:#b9cbdb}
 }
+
+/* ServiceTitan Text2Chat: shim.js adds a fixed 84x84 div (inline bottom:0;right:0;z-index:99999) holding the widget iframe.
+   On phones, lift the collapsed bubble above the sticky Call/Book bar. When the chat opens full-screen the shim sets top:0, so leave that state alone. */
+@media(max-width:600px){
+ body>div:has(>iframe[src^="https://text2chat-widget.servicetitan.com"]):not([style*="top: 0"]){bottom:calc(62px + env(safe-area-inset-bottom,0px))!important}
+}
+
